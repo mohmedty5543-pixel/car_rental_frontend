@@ -1,0 +1,516 @@
+{
+  "users": [
+    {
+      "id": "u_001",
+      "username": "ahmed_k",
+      "email": "ahmed@example.com",
+      "phone": "+971501112233",
+      "role": "CUSTOMER",
+      "avatar": "https://i.pravatar.cc/150?img=12",
+      "is_active": true,
+      "created_at": "2025-01-12T09:24:00Z"
+    },
+    {
+      "id": "u_002",
+      "username": "sara_m",
+      "email": "sara@example.com",
+      "phone": "+971502223344",
+      "role": "CUSTOMER",
+      "avatar": "https://i.pravatar.cc/150?img=32",
+      "is_active": true,
+      "created_at": "2025-02-03T11:05:00Z"
+    },
+    {
+      "id": "u_003",
+      "username": "omar_v",
+      "email": "omar@marinaauto.ae",
+      "phone": "+971503334455",
+      "role": "VENDOR_STAFF",
+      "avatar": "https://i.pravatar.cc/150?img=7",
+      "is_active": true,
+      "created_at": "2024-11-21T08:00:00Z"
+    },
+    {
+      "id": "u_004",
+      "username": "layla_v",
+      "email": "layla@skyline.ae",
+      "phone": "+971504445566",
+      "role": "VENDOR_STAFF",
+      "avatar": "https://i.pravatar.cc/150?img=45",
+      "is_active": true,
+      "created_at": "2024-09-15T13:30:00Z"
+    },
+    {
+      "id": "u_005",
+      "username": "khaled_v",
+      "email": "khaled@apexmotors.ae",
+      "phone": "+971505556677",
+      "role": "VENDOR_STAFF",
+      "avatar": "https://i.pravatar.cc/150?img=15",
+      "is_active": true,
+      "created_at": "2024-08-02T10:10:00Z"
+    },
+    {
+      "id": "u_006",
+      "username": "noura_a",
+      "email": "noura@rentflow.app",
+      "phone": "+971506667788",
+      "role": "ADMIN",
+      "avatar": "https://i.pravatar.cc/150?img=49",
+      "is_active": true,
+      "created_at": "2024-06-01T07:00:00Z"
+    }
+  ],
+  "vendors": [
+    {
+      "id": "v_001",
+      "name": "Marina Auto",
+      "type": "COMPANY",
+      "owner_user_id": "u_003",
+      "phone": "+97143331111",
+      "address": "Dubai Marina Walk, Dubai",
+      "description": "Premium EV and luxury rentals on the Marina.",
+      "is_verified": true,
+      "rating": 4.9,
+      "created_at": "2024-11-21T08:00:00Z"
+    },
+    {
+      "id": "v_002",
+      "name": "Skyline Rentals",
+      "type": "COMPANY",
+      "owner_user_id": "u_004",
+      "phone": "+97144442222",
+      "address": "Downtown Dubai, Burj Vista 2",
+      "description": "City SUVs and executive sedans with concierge delivery.",
+      "is_verified": true,
+      "rating": 4.8,
+      "created_at": "2024-09-15T13:30:00Z"
+    },
+    {
+      "id": "v_003",
+      "name": "Apex Motors",
+      "type": "INDIVIDUAL",
+      "owner_user_id": "u_005",
+      "phone": "+97145553333",
+      "address": "Palm Jumeirah, Golden Mile",
+      "description": "Hand-picked sports cars by enthusiasts, for enthusiasts.",
+      "is_verified": true,
+      "rating": 5.0,
+      "created_at": "2024-08-02T10:10:00Z"
+    },
+    {
+      "id": "v_004",
+      "name": "Easy Wheels",
+      "type": "INDIVIDUAL",
+      "owner_user_id": "u_005",
+      "phone": "+97146664444",
+      "address": "Al Barsha 1, Dubai",
+      "description": "Affordable everyday rentals with flexible pickup.",
+      "is_verified": false,
+      "rating": 4.6,
+      "created_at": "2025-01-04T09:00:00Z"
+    }
+  ],
+  "vendor_members": [
+    {
+      "id": "vm_001",
+      "vendor_id": "v_001",
+      "user_id": "u_003",
+      "role": "ADMIN",
+      "joined_at": "2024-11-21T08:00:00Z"
+    },
+    {
+      "id": "vm_002",
+      "vendor_id": "v_002",
+      "user_id": "u_004",
+      "role": "ADMIN",
+      "joined_at": "2024-09-15T13:30:00Z"
+    },
+    {
+      "id": "vm_003",
+      "vendor_id": "v_002",
+      "user_id": "u_003",
+      "role": "MANAGER",
+      "joined_at": "2025-02-12T10:00:00Z"
+    }
+  ],
+  "drivers": [
+    {
+      "id": "d_001",
+      "vendor_id": "v_001",
+      "name": "Hassan Ali",
+      "phone": "+971507771111",
+      "rating": 4.9,
+      "is_available": true,
+      "created_at": "2025-01-10T09:00:00Z"
+    },
+    {
+      "id": "d_002",
+      "vendor_id": "v_002",
+      "name": "Yusuf Rahman",
+      "phone": "+971508882222",
+      "rating": 4.8,
+      "is_available": true,
+      "created_at": "2025-01-18T09:00:00Z"
+    },
+    {
+      "id": "d_003",
+      "vendor_id": "v_002",
+      "name": "Mariam Sayed",
+      "phone": "+971509993333",
+      "rating": 4.95,
+      "is_available": false,
+      "created_at": "2025-02-02T09:00:00Z"
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "tesla-model-3",
+      "vendor_id": "v_001",
+      "brand": "Tesla",
+      "model": "Model 3",
+      "year": 2024,
+      "color": "Pearl White",
+      "plate_number": "DXB-A-12345",
+      "description": "Long Range AWD with Autopilot, premium interior.",
+      "price_per_day": 89,
+      "fuel_type": "Electric",
+      "transmission": "Automatic",
+      "city": "Dubai Marina",
+      "status": "AVAILABLE",
+      "images": [
+        "https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "created_at": "2025-01-15T10:00:00Z"
+    },
+    {
+      "id": "range-rover-velar",
+      "vendor_id": "v_002",
+      "brand": "Range Rover",
+      "model": "Velar",
+      "year": 2023,
+      "color": "Santorini Black",
+      "plate_number": "DXB-B-22441",
+      "description": "Sleek mid-size SUV with panoramic roof.",
+      "price_per_day": 145,
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "city": "Downtown",
+      "status": "AVAILABLE",
+      "images": [
+        "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "created_at": "2024-12-01T10:00:00Z"
+    },
+    {
+      "id": "bmw-m4",
+      "vendor_id": "v_003",
+      "brand": "BMW",
+      "model": "M4 Competition",
+      "year": 2024,
+      "color": "Isle of Man Green",
+      "plate_number": "DXB-C-77001",
+      "description": "510hp twin-turbo, carbon ceramic brakes.",
+      "price_per_day": 220,
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "city": "Palm Jumeirah",
+      "status": "BOOKED",
+      "images": [
+        "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "created_at": "2024-10-22T10:00:00Z"
+    },
+    {
+      "id": "toyota-camry",
+      "vendor_id": "v_004",
+      "brand": "Toyota",
+      "model": "Camry Hybrid",
+      "year": 2023,
+      "color": "Silver",
+      "plate_number": "DXB-D-33510",
+      "description": "Fuel-efficient hybrid sedan, perfect for daily city drives.",
+      "price_per_day": 52,
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "city": "Deira",
+      "status": "AVAILABLE",
+      "images": [
+        "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "created_at": "2024-08-18T10:00:00Z"
+    },
+    {
+      "id": "mercedes-s-class",
+      "vendor_id": "v_002",
+      "brand": "Mercedes-Benz",
+      "model": "S 500",
+      "year": 2024,
+      "color": "Obsidian Black",
+      "plate_number": "DXB-E-90120",
+      "description": "Flagship luxury saloon, rear-seat executive package.",
+      "price_per_day": 280,
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "city": "DIFC",
+      "status": "AVAILABLE",
+      "images": [
+        "https://images.unsplash.com/photo-1622200294772-e411c6e44e3a?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "created_at": "2025-02-10T10:00:00Z"
+    },
+    {
+      "id": "porsche-taycan",
+      "vendor_id": "v_001",
+      "brand": "Porsche",
+      "model": "Taycan 4S",
+      "year": 2024,
+      "color": "Frozen Blue",
+      "plate_number": "DXB-F-55088",
+      "description": "All-electric sports sedan with 800V architecture.",
+      "price_per_day": 310,
+      "fuel_type": "Electric",
+      "transmission": "Automatic",
+      "city": "Business Bay",
+      "status": "AVAILABLE",
+      "images": [
+        "https://images.unsplash.com/photo-1611821064430-0d40291d0f0b?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "created_at": "2025-03-01T10:00:00Z"
+    },
+    {
+      "id": "hyundai-tucson",
+      "vendor_id": "v_004",
+      "brand": "Hyundai",
+      "model": "Tucson",
+      "year": 2023,
+      "color": "Phantom Black",
+      "plate_number": "DXB-G-11223",
+      "description": "Family SUV with smart cruise and roomy cabin.",
+      "price_per_day": 64,
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "city": "Al Barsha",
+      "status": "MAINTENANCE",
+      "images": [
+        "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "created_at": "2024-09-20T10:00:00Z"
+    },
+    {
+      "id": "mini-cooper",
+      "vendor_id": "v_002",
+      "brand": "MINI",
+      "model": "Cooper S",
+      "year": 2023,
+      "color": "Chili Red",
+      "plate_number": "DXB-H-44556",
+      "description": "Iconic hot-hatch with go-kart handling.",
+      "price_per_day": 58,
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "city": "JBR",
+      "status": "AVAILABLE",
+      "images": [
+        "https://images.unsplash.com/photo-1617469767053-d3b523a0b982?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "created_at": "2024-11-05T10:00:00Z"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "b_001",
+      "user_id": "u_001",
+      "vehicle_id": "bmw-m4",
+      "vendor_id": "v_003",
+      "start_date": "2025-06-02",
+      "end_date": "2025-06-05",
+      "pickup_location": "Palm Jumeirah",
+      "return_location": "Palm Jumeirah",
+      "status": "IN_PROGRESS",
+      "total_price": 660,
+      "with_driver": false,
+      "customer_notes": "Please have it fueled and clean.",
+      "rejection_reason": null,
+      "vendor_response_at": "2025-05-30T14:12:00Z",
+      "created_at": "2025-05-29T09:30:00Z"
+    },
+    {
+      "id": "b_002",
+      "user_id": "u_002",
+      "vehicle_id": "tesla-model-3",
+      "vendor_id": "v_001",
+      "start_date": "2025-06-10",
+      "end_date": "2025-06-14",
+      "pickup_location": "Dubai Marina",
+      "return_location": "DXB Airport T3",
+      "status": "CONFIRMED",
+      "total_price": 356,
+      "with_driver": false,
+      "customer_notes": "Airport drop-off.",
+      "rejection_reason": null,
+      "vendor_response_at": "2025-06-01T16:00:00Z",
+      "created_at": "2025-06-01T10:00:00Z"
+    },
+    {
+      "id": "b_003",
+      "user_id": "u_001",
+      "vehicle_id": "mercedes-s-class",
+      "vendor_id": "v_002",
+      "start_date": "2025-06-20",
+      "end_date": "2025-06-22",
+      "pickup_location": "DIFC",
+      "return_location": "DIFC",
+      "status": "PENDING",
+      "total_price": 560,
+      "with_driver": true,
+      "customer_notes": "With driver for an event.",
+      "rejection_reason": null,
+      "vendor_response_at": null,
+      "created_at": "2025-06-03T13:00:00Z"
+    },
+    {
+      "id": "b_004",
+      "user_id": "u_002",
+      "vehicle_id": "hyundai-tucson",
+      "vendor_id": "v_004",
+      "start_date": "2025-05-12",
+      "end_date": "2025-05-15",
+      "pickup_location": "Al Barsha",
+      "return_location": "Al Barsha",
+      "status": "COMPLETED",
+      "total_price": 192,
+      "with_driver": false,
+      "customer_notes": null,
+      "rejection_reason": null,
+      "vendor_response_at": "2025-05-10T08:00:00Z",
+      "created_at": "2025-05-09T11:00:00Z"
+    },
+    {
+      "id": "b_005",
+      "user_id": "u_002",
+      "vehicle_id": "porsche-taycan",
+      "vendor_id": "v_001",
+      "start_date": "2025-04-22",
+      "end_date": "2025-04-24",
+      "pickup_location": "Business Bay",
+      "return_location": "Business Bay",
+      "status": "REJECTED",
+      "total_price": 620,
+      "with_driver": false,
+      "customer_notes": "Weekend trip.",
+      "rejection_reason": "Vehicle scheduled for service on those dates.",
+      "vendor_response_at": "2025-04-20T18:30:00Z",
+      "created_at": "2025-04-20T12:00:00Z"
+    }
+  ],
+  "payments": [
+    {
+      "id": "p_001",
+      "booking_id": "b_001",
+      "amount": 660,
+      "method": "CARD",
+      "status": "PAID",
+      "reference_code": "PAY-7F2A91",
+      "paid_at": "2025-05-30T14:15:00Z",
+      "created_at": "2025-05-29T09:30:00Z"
+    },
+    {
+      "id": "p_002",
+      "booking_id": "b_002",
+      "amount": 356,
+      "method": "ONLINE",
+      "status": "PAID",
+      "reference_code": "PAY-A1C04E",
+      "paid_at": "2025-06-01T16:02:00Z",
+      "created_at": "2025-06-01T10:00:00Z"
+    },
+    {
+      "id": "p_003",
+      "booking_id": "b_003",
+      "amount": 560,
+      "method": "CASH",
+      "status": "PENDING",
+      "reference_code": "PAY-PENDING-03",
+      "paid_at": null,
+      "created_at": "2025-06-03T13:00:00Z"
+    },
+    {
+      "id": "p_004",
+      "booking_id": "b_004",
+      "amount": 192,
+      "method": "CARD",
+      "status": "PAID",
+      "reference_code": "PAY-99B233",
+      "paid_at": "2025-05-10T08:05:00Z",
+      "created_at": "2025-05-09T11:00:00Z"
+    },
+    {
+      "id": "p_005",
+      "booking_id": "b_005",
+      "amount": 620,
+      "method": "CARD",
+      "status": "REFUNDED",
+      "reference_code": "PAY-REF-22Z",
+      "paid_at": "2025-04-20T12:05:00Z",
+      "created_at": "2025-04-20T12:00:00Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "r_001",
+      "booking_id": "b_004",
+      "user_id": "u_002",
+      "vendor_id": "v_004",
+      "rating": 5,
+      "comment": "Smooth pickup, car was spotless. Would rent again!",
+      "created_at": "2025-05-16T09:00:00Z"
+    },
+    {
+      "id": "r_002",
+      "booking_id": "b_001",
+      "user_id": "u_001",
+      "vendor_id": "v_003",
+      "rating": 5,
+      "comment": "Insane performance, vendor was super professional.",
+      "created_at": "2025-06-05T20:00:00Z"
+    }
+  ],
+  "availability": [
+    {
+      "id": "a_001",
+      "vehicle_id": "bmw-m4",
+      "start_date": "2025-06-02",
+      "end_date": "2025-06-05",
+      "status": "BOOKED"
+    },
+    {
+      "id": "a_002",
+      "vehicle_id": "tesla-model-3",
+      "start_date": "2025-06-10",
+      "end_date": "2025-06-14",
+      "status": "BOOKED"
+    },
+    {
+      "id": "a_003",
+      "vehicle_id": "hyundai-tucson",
+      "start_date": "2025-06-01",
+      "end_date": "2025-06-12",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "a_004",
+      "vehicle_id": "porsche-taycan",
+      "start_date": "2025-06-15",
+      "end_date": "2025-06-18",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "a_005",
+      "vehicle_id": "mercedes-s-class",
+      "start_date": "2025-06-20",
+      "end_date": "2025-06-22",
+      "status": "BOOKED"
+    }
+  ]
+}
